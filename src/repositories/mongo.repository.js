@@ -1,4 +1,4 @@
-import Habitacion from "../models/habitacion.schema";
+import Habitacion from "../models/habitacion.schema.js";
 
 export default class MongoRepository {
     async createHabitacion(nombre, plazasDisponibles) {
